@@ -1,5 +1,4 @@
-index.js: 
-
+// alert("Hello guysss");
 
 console.log("hello from JS!")
 
@@ -18,8 +17,7 @@ var users = [
 
 var id = 0;
 
-function toggleUser()
-{
+function toggleUser(){
     id = (id + 1)%2
     // get the elements
 
