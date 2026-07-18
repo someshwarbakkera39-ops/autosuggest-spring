@@ -2,36 +2,56 @@ index.css:
 
 ```body{
     margin: 0px;
+    background-color: black;
 }
 
 h1 {
-    color: red;
+    color: rgb(44, 14, 167);
 }
 
 .navbar{
     border-style: solid;
     border-width: 1px;
-    border-color: gray;
+    border-color: black;
     padding: 20px;
     text-align: center;
+    background-color: rgb(22, 215, 218);
 }
 
 .navbar a{
     padding: 20px;
     text-decoration: none;
-    color: black;
-}```
+    color: rgb(215, 49, 23);
+    font-size: 20px;
+}
 
 .navbar a:hover{
-    color: rgb(119, 53, 53);
-    background-color: hsl(0, 2%, 90%);
+    color: rgb(152, 26, 89);
+    background-color: rgb(58, 200, 84);
 }
 
 .card{
-    border:1px solid black;
+    border: 1px solid black;
     width: 350px;
     border-radius: 30px;
     text-align: center;
     margin-top: 70px;
     overflow: hidden;
+    /* margin-left: 40%; */
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+    background-color: rgb(216, 120, 24);
 }
+
+.card img{
+    /* width: 300px; */
+    width: 100%;
+}
+
+.card button{
+    border-style: none;
+    padding: 10px;
+    width: 80%;
+    border-radius: 8px;
+}```
