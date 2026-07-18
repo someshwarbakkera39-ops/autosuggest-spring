@@ -23,5 +23,15 @@ h1 {
 }```
 
 .navbar a:hover{
-    background-color: #9c3939;
+    color: rgb(119, 53, 53);
+    background-color: hsl(0, 2%, 90%);
+}
+
+.card{
+    border:1px solid black;
+    width: 350px;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 70px;
+    overflow: hidden;
 }
